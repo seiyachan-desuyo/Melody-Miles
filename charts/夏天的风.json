@@ -1,0 +1,1597 @@
+{
+ "title": "夏天的风",
+ "titleEn": "Summer Wind",
+ "bpm": 112.3,
+ "duration": 241.749,
+ "audio": {
+  "vocal": "music/夏天的风/夏天的风_人声.m4a",
+  "inst": "music/夏天的风/夏天的风_伴奏.m4a"
+ },
+ "difficulty": "normal",
+ "generator": "build_chart.py@1.0.0",
+ "generatedAt": "2026-08-23T09:39:03+00:00",
+ "vocalRange": {
+  "low": 57.0,
+  "median": 62.1,
+  "high": 68.9
+ },
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 44.0,
+   "tier": 0,
+   "label": "缓冲段"
+  },
+  {
+   "start": 44.0,
+   "end": 56.0,
+   "tier": 1,
+   "label": "叙述段"
+  },
+  {
+   "start": 56.0,
+   "end": 68.0,
+   "tier": 2,
+   "label": "推进段"
+  },
+  {
+   "start": 68.0,
+   "end": 80.0,
+   "tier": 1,
+   "label": "叙述段"
+  },
+  {
+   "start": 80.0,
+   "end": 92.0,
+   "tier": 3,
+   "label": "高潮段"
+  },
+  {
+   "start": 92.0,
+   "end": 104.0,
+   "tier": 2,
+   "label": "推进段"
+  },
+  {
+   "start": 104.0,
+   "end": 136.0,
+   "tier": 1,
+   "label": "叙述段"
+  },
+  {
+   "start": 136.0,
+   "end": 148.0,
+   "tier": 2,
+   "label": "推进段"
+  },
+  {
+   "start": 148.0,
+   "end": 160.0,
+   "tier": 1,
+   "label": "叙述段"
+  },
+  {
+   "start": 160.0,
+   "end": 172.0,
+   "tier": 3,
+   "label": "高潮段"
+  },
+  {
+   "start": 172.0,
+   "end": 184.0,
+   "tier": 2,
+   "label": "推进段"
+  },
+  {
+   "start": 184.0,
+   "end": 196.0,
+   "tier": 3,
+   "label": "高潮段"
+  },
+  {
+   "start": 196.0,
+   "end": 220.0,
+   "tier": 2,
+   "label": "推进段"
+  },
+  {
+   "start": 220.0,
+   "end": 241.749,
+   "tier": 0,
+   "label": "缓冲段"
+  }
+ ],
+ "lyrics": [
+  {
+   "time": 6.11,
+   "text": "♪",
+   "end": 9.38
+  },
+  {
+   "time": 10.1,
+   "text": "♪",
+   "end": 12.24
+  },
+  {
+   "time": 18.97,
+   "text": "七月的风懒懒的",
+   "end": 22.57
+  },
+  {
+   "time": 23.13,
+   "text": "连云都变热热的",
+   "end": 26.68
+  },
+  {
+   "time": 27.31,
+   "text": "不久后天闷闷的",
+   "end": 30.7
+  },
+  {
+   "time": 30.75,
+   "text": "一阵云后雨下过",
+   "end": 32.37
+  },
+  {
+   "time": 33.76,
+   "text": "♪",
+   "end": 34.58
+  },
+  {
+   "time": 37.59,
+   "text": "气温 爬升到无法再忍受",
+   "end": 43.47
+  },
+  {
+   "time": 44.26,
+   "text": "索性闭上了双眼",
+   "end": 47.05
+  },
+  {
+   "time": 47.39,
+   "text": "让想象任意改变",
+   "end": 52.15
+  },
+  {
+   "time": 52.2,
+   "text": "场景 两个人一起散着步",
+   "end": 56.77
+  },
+  {
+   "time": 56.89,
+   "text": "我的脸也轻轻贴着你胸口",
+   "end": 61.23
+  },
+  {
+   "time": 61.46,
+   "text": "听到心跳 Wo",
+   "end": 63.74
+  },
+  {
+   "time": 64.06,
+   "text": "在乎我 和天气一样温度",
+   "end": 69.29
+  },
+  {
+   "time": 69.61,
+   "text": "夏天的风 我永远记得",
+   "end": 73.49
+  },
+  {
+   "time": 73.93,
+   "text": "清清楚楚地说你爱我",
+   "end": 77.76
+  },
+  {
+   "time": 78.18,
+   "text": "我看见你酷酷的笑容",
+   "end": 82.51
+  },
+  {
+   "time": 82.66,
+   "text": "也有腼腆的时候",
+   "end": 87.41
+  },
+  {
+   "time": 87.56,
+   "text": "夏天的风 正暖暖吹过",
+   "end": 90.35
+  },
+  {
+   "time": 90.77,
+   "text": "穿过头发穿过耳朵",
+   "end": 95.28
+  },
+  {
+   "time": 95.43,
+   "text": "你和我的夏天",
+   "end": 98.93
+  },
+  {
+   "time": 99.08,
+   "text": "风轻轻说着",
+   "end": 100.8
+  },
+  {
+   "time": 104.93,
+   "text": "温柔懒懒的海风",
+   "end": 106.3
+  },
+  {
+   "time": 106.56,
+   "text": "吹到高高的山峰",
+   "end": 109.14
+  },
+  {
+   "time": 109.53,
+   "text": "温的风 山的峰",
+   "end": 110.58
+  },
+  {
+   "time": 113.24,
+   "text": "吹成了山风",
+   "end": 115.82
+  },
+  {
+   "time": 115.87,
+   "text": "温柔懒懒的海风",
+   "end": 117.08
+  },
+  {
+   "time": 117.4,
+   "text": "吹到高高的山峰",
+   "end": 118.75
+  },
+  {
+   "time": 120.3,
+   "text": "温的风 山的峰",
+   "end": 120.65
+  },
+  {
+   "time": 120.7,
+   "text": "吹成了山风",
+   "end": 121.3
+  },
+  {
+   "time": 121.65,
+   "text": "温柔懒懒的海风",
+   "end": 123.16
+  },
+  {
+   "time": 123.27,
+   "text": "吹到高高的山峰",
+   "end": 125.83
+  },
+  {
+   "time": 125.88,
+   "text": "温的风 山的峰",
+   "end": 128.01
+  },
+  {
+   "time": 128.22,
+   "text": "吹成了山风",
+   "end": 129.99
+  },
+  {
+   "time": 130.36,
+   "text": "为什么你不在",
+   "end": 131.43
+  },
+  {
+   "time": 131.59,
+   "text": "为什么你不回来",
+   "end": 135.54
+  },
+  {
+   "time": 136.32,
+   "text": "场景 两个人一起散着步",
+   "end": 140.76
+  },
+  {
+   "time": 141.08,
+   "text": "我的脸也轻轻贴着你胸口",
+   "end": 145.47
+  },
+  {
+   "time": 145.64,
+   "text": "听到心跳 Wo",
+   "end": 148.23
+  },
+  {
+   "time": 148.28,
+   "text": "在乎我 和天气一样温度",
+   "end": 153.6
+  },
+  {
+   "time": 153.81,
+   "text": "夏天的风 我永远记得",
+   "end": 157.73
+  },
+  {
+   "time": 158.13,
+   "text": "清清楚楚地说你爱我",
+   "end": 161.96
+  },
+  {
+   "time": 162.38,
+   "text": "我看见你酷酷的笑容",
+   "end": 166.71
+  },
+  {
+   "time": 166.86,
+   "text": "也有腼腆的时候",
+   "end": 171.61
+  },
+  {
+   "time": 171.76,
+   "text": "夏天的风 正暖暖吹过",
+   "end": 174.82
+  },
+  {
+   "time": 174.97,
+   "text": "穿过头发穿过耳朵",
+   "end": 179.48
+  },
+  {
+   "time": 179.63,
+   "text": "你和我的夏天",
+   "end": 183.13
+  },
+  {
+   "time": 183.28,
+   "text": "风轻轻说着",
+   "end": 186.15
+  },
+  {
+   "time": 187.5,
+   "text": "夏天的风 我永远记得",
+   "end": 191.67
+  },
+  {
+   "time": 191.82,
+   "text": "清清楚楚地说你爱我",
+   "end": 195.92
+  },
+  {
+   "time": 196.07,
+   "text": "我看见你酷酷的笑容",
+   "end": 200.4
+  },
+  {
+   "time": 200.55,
+   "text": "也有腼腆的时候",
+   "end": 205.3
+  },
+  {
+   "time": 205.45,
+   "text": "夏天的风 正暖暖吹过",
+   "end": 208.51
+  },
+  {
+   "time": 208.66,
+   "text": "穿过头发穿过耳朵",
+   "end": 213.17
+  },
+  {
+   "time": 213.32,
+   "text": "你和我的夏天",
+   "end": 216.82
+  },
+  {
+   "time": 216.97,
+   "text": "风轻轻说着",
+   "end": 218.57
+  },
+  {
+   "time": 219.31,
+   "text": "♪",
+   "end": 221.15
+  },
+  {
+   "time": 224.61,
+   "text": "♪",
+   "end": 225.61
+  },
+  {
+   "time": 228.74,
+   "text": "♪",
+   "end": 230.62
+  }
+ ],
+ "lyricsSource": "asr+vocal-energy-snap",
+ "notes": [
+  {
+   "time": 10.89,
+   "type": "duck",
+   "pitch": 61.8
+  },
+  {
+   "time": 14.582,
+   "type": "deer",
+   "pitch": 62.1
+  },
+  {
+   "time": 20.55,
+   "type": "jump",
+   "pitch": 63.9
+  },
+  {
+   "time": 24.752,
+   "type": "jump",
+   "pitch": 63.9
+  },
+  {
+   "time": 28.77,
+   "type": "jump",
+   "pitch": 63.8
+  },
+  {
+   "time": 31.649,
+   "type": "branch",
+   "pitch": 62.0
+  },
+  {
+   "time": 35.596,
+   "type": "jump",
+   "pitch": 62.1
+  },
+  {
+   "time": 38.243,
+   "type": "deer",
+   "pitch": 61.9
+  },
+  {
+   "time": 42.812,
+   "type": "cow",
+   "pitch": 69.0,
+   "hold": 1.05
+  },
+  {
+   "time": 46.393,
+   "type": "deer",
+   "pitch": 62.0
+  },
+  {
+   "time": 50.364,
+   "type": "cow",
+   "pitch": 66.0,
+   "hold": 1.47
+  },
+  {
+   "time": 53.87,
+   "type": "jump",
+   "pitch": 70.5
+  },
+  {
+   "time": 57.469,
+   "type": "duck",
+   "pitch": 61.4
+  },
+  {
+   "time": 60.116,
+   "type": "branch",
+   "pitch": 58.4
+  },
+  {
+   "time": 62.229,
+   "type": "jump",
+   "pitch": 67.3
+  },
+  {
+   "time": 66.664,
+   "type": "cow",
+   "pitch": 63.9,
+   "hold": 2.31
+  },
+  {
+   "time": 70.356,
+   "type": "jump",
+   "pitch": 62.1
+  },
+  {
+   "time": 74.025,
+   "type": "deer",
+   "pitch": 62.1
+  },
+  {
+   "time": 77.717,
+   "type": "duck",
+   "pitch": 61.8
+  },
+  {
+   "time": 80.341,
+   "type": "branch",
+   "pitch": 61.9
+  },
+  {
+   "time": 82.663,
+   "type": "duck",
+   "pitch": 56.8
+  },
+  {
+   "time": 86.657,
+   "type": "jump",
+   "pitch": 65.7
+  },
+  {
+   "time": 92.605,
+   "type": "owl",
+   "pitch": 62.1,
+   "hold": 2.48
+  },
+  {
+   "time": 96.665,
+   "type": "deer",
+   "pitch": 66.0
+  },
+  {
+   "time": 102.98,
+   "type": "owl",
+   "pitch": 62.1,
+   "hold": 3.0
+  },
+  {
+   "time": 108.251,
+   "type": "branch",
+   "pitch": 59.9
+  },
+  {
+   "time": 110.666,
+   "type": "duck",
+   "pitch": 49.8
+  },
+  {
+   "time": 115.078,
+   "type": "branch",
+   "pitch": 61.9
+  },
+  {
+   "time": 118.77,
+   "type": "deer",
+   "pitch": 62.1
+  },
+  {
+   "time": 121.765,
+   "type": "duck",
+   "pitch": 61.9
+  },
+  {
+   "time": 125.388,
+   "type": "branch",
+   "pitch": 61.8
+  },
+  {
+   "time": 129.312,
+   "type": "duck",
+   "pitch": 49.7
+  },
+  {
+   "time": 132.981,
+   "type": "branch",
+   "pitch": 61.9
+  },
+  {
+   "time": 138.066,
+   "type": "jump",
+   "pitch": 69.3
+  },
+  {
+   "time": 142.454,
+   "type": "jump",
+   "pitch": 68.5
+  },
+  {
+   "time": 146.425,
+   "type": "jump",
+   "pitch": 68.9
+  },
+  {
+   "time": 148.77,
+   "type": "jump",
+   "pitch": 71.0
+  },
+  {
+   "time": 151.928,
+   "type": "cow",
+   "pitch": 63.9,
+   "hold": 1.38
+  },
+  {
+   "time": 154.831,
+   "type": "deer",
+   "pitch": 67.5
+  },
+  {
+   "time": 160.357,
+   "type": "duck",
+   "pitch": 60.9
+  },
+  {
+   "time": 164.026,
+   "type": "jump",
+   "pitch": 62.1
+  },
+  {
+   "time": 167.718,
+   "type": "jump",
+   "pitch": 62.1
+  },
+  {
+   "time": 171.41,
+   "type": "deer",
+   "pitch": 62.1
+  },
+  {
+   "time": 175.078,
+   "type": "jump",
+   "pitch": 62.1
+  },
+  {
+   "time": 178.77,
+   "type": "deer",
+   "pitch": 62.1
+  },
+  {
+   "time": 182.462,
+   "type": "jump",
+   "pitch": 65.8
+  },
+  {
+   "time": 186.34,
+   "type": "jump",
+   "pitch": 74.1
+  },
+  {
+   "time": 190.357,
+   "type": "branch",
+   "pitch": 57.0
+  },
+  {
+   "time": 194.364,
+   "type": "owl",
+   "pitch": 62.1,
+   "hold": 2.3
+  },
+  {
+   "time": 198.252,
+   "type": "duck",
+   "pitch": 61.8
+  },
+  {
+   "time": 201.944,
+   "type": "jump",
+   "pitch": 62.1
+  },
+  {
+   "time": 206.941,
+   "type": "owl",
+   "pitch": 62.1,
+   "hold": 2.23
+  },
+  {
+   "time": 210.884,
+   "type": "deer",
+   "pitch": 62.1
+  },
+  {
+   "time": 214.552,
+   "type": "jump",
+   "pitch": 62.1
+  },
+  {
+   "time": 219.586,
+   "type": "cow",
+   "pitch": 62.0,
+   "hold": 1.26
+  },
+  {
+   "time": 225.628,
+   "type": "branch",
+   "pitch": 61.8
+  },
+  {
+   "time": 230.058,
+   "type": "cow",
+   "pitch": 69.0,
+   "hold": 2.05
+  }
+ ],
+ "difficulties": {
+  "easy": [
+   {
+    "time": 10.89,
+    "type": "duck",
+    "pitch": 61.8
+   },
+   {
+    "time": 16.161,
+    "type": "deer",
+    "pitch": 62.1
+   },
+   {
+    "time": 20.55,
+    "type": "jump",
+    "pitch": 63.9
+   },
+   {
+    "time": 24.752,
+    "type": "jump",
+    "pitch": 63.9
+   },
+   {
+    "time": 28.77,
+    "type": "jump",
+    "pitch": 63.8
+   },
+   {
+    "time": 34.04,
+    "type": "branch",
+    "pitch": 56.9
+   },
+   {
+    "time": 38.243,
+    "type": "deer",
+    "pitch": 61.9
+   },
+   {
+    "time": 42.812,
+    "type": "cow",
+    "pitch": 69.0,
+    "hold": 1.05
+   },
+   {
+    "time": 46.393,
+    "type": "deer",
+    "pitch": 62.0
+   },
+   {
+    "time": 50.364,
+    "type": "cow",
+    "pitch": 66.0,
+    "hold": 1.47
+   },
+   {
+    "time": 53.87,
+    "type": "jump",
+    "pitch": 70.5
+   },
+   {
+    "time": 60.116,
+    "type": "duck",
+    "pitch": 58.4
+   },
+   {
+    "time": 66.664,
+    "type": "cow",
+    "pitch": 63.9,
+    "hold": 2.31
+   },
+   {
+    "time": 71.935,
+    "type": "branch",
+    "pitch": 61.9
+   },
+   {
+    "time": 80.341,
+    "type": "duck",
+    "pitch": 61.9
+   },
+   {
+    "time": 85.612,
+    "type": "jump",
+    "pitch": 62.1
+   },
+   {
+    "time": 92.605,
+    "type": "owl",
+    "pitch": 62.1,
+    "hold": 2.48
+   },
+   {
+    "time": 96.665,
+    "type": "deer",
+    "pitch": 66.0
+   },
+   {
+    "time": 102.98,
+    "type": "owl",
+    "pitch": 62.1,
+    "hold": 3.0
+   },
+   {
+    "time": 108.251,
+    "type": "branch",
+    "pitch": 59.9
+   },
+   {
+    "time": 115.078,
+    "type": "duck",
+    "pitch": 61.9
+   },
+   {
+    "time": 121.765,
+    "type": "branch",
+    "pitch": 61.9
+   },
+   {
+    "time": 125.388,
+    "type": "duck",
+    "pitch": 61.8
+   },
+   {
+    "time": 130.868,
+    "type": "branch",
+    "pitch": 49.7
+   },
+   {
+    "time": 138.066,
+    "type": "jump",
+    "pitch": 69.3
+   },
+   {
+    "time": 142.454,
+    "type": "jump",
+    "pitch": 68.5
+   },
+   {
+    "time": 145.612,
+    "type": "duck",
+    "pitch": 57.0
+   },
+   {
+    "time": 148.77,
+    "type": "jump",
+    "pitch": 71.0
+   },
+   {
+    "time": 151.928,
+    "type": "cow",
+    "pitch": 63.9,
+    "hold": 1.38
+   },
+   {
+    "time": 154.831,
+    "type": "deer",
+    "pitch": 67.5
+   },
+   {
+    "time": 160.357,
+    "type": "branch",
+    "pitch": 60.9
+   },
+   {
+    "time": 165.605,
+    "type": "deer",
+    "pitch": 62.1
+   },
+   {
+    "time": 170.876,
+    "type": "jump",
+    "pitch": 66.1
+   },
+   {
+    "time": 176.147,
+    "type": "jump",
+    "pitch": 62.1
+   },
+   {
+    "time": 181.394,
+    "type": "jump",
+    "pitch": 67.0
+   },
+   {
+    "time": 186.34,
+    "type": "jump",
+    "pitch": 74.1
+   },
+   {
+    "time": 194.364,
+    "type": "owl",
+    "pitch": 62.1,
+    "hold": 2.3
+   },
+   {
+    "time": 199.831,
+    "type": "deer",
+    "pitch": 62.1
+   },
+   {
+    "time": 206.941,
+    "type": "owl",
+    "pitch": 62.1,
+    "hold": 2.23
+   },
+   {
+    "time": 212.463,
+    "type": "duck",
+    "pitch": 62.0
+   },
+   {
+    "time": 219.586,
+    "type": "cow",
+    "pitch": 62.0,
+    "hold": 1.26
+   },
+   {
+    "time": 225.628,
+    "type": "branch",
+    "pitch": 61.8
+   },
+   {
+    "time": 230.058,
+    "type": "cow",
+    "pitch": 69.0,
+    "hold": 2.05
+   }
+  ],
+  "normal": [
+   {
+    "time": 10.89,
+    "type": "duck",
+    "pitch": 61.8
+   },
+   {
+    "time": 14.582,
+    "type": "deer",
+    "pitch": 62.1
+   },
+   {
+    "time": 20.55,
+    "type": "jump",
+    "pitch": 63.9
+   },
+   {
+    "time": 24.752,
+    "type": "jump",
+    "pitch": 63.9
+   },
+   {
+    "time": 28.77,
+    "type": "jump",
+    "pitch": 63.8
+   },
+   {
+    "time": 31.649,
+    "type": "branch",
+    "pitch": 62.0
+   },
+   {
+    "time": 35.596,
+    "type": "jump",
+    "pitch": 62.1
+   },
+   {
+    "time": 38.243,
+    "type": "deer",
+    "pitch": 61.9
+   },
+   {
+    "time": 42.812,
+    "type": "cow",
+    "pitch": 69.0,
+    "hold": 1.05
+   },
+   {
+    "time": 46.393,
+    "type": "deer",
+    "pitch": 62.0
+   },
+   {
+    "time": 50.364,
+    "type": "cow",
+    "pitch": 66.0,
+    "hold": 1.47
+   },
+   {
+    "time": 53.87,
+    "type": "jump",
+    "pitch": 70.5
+   },
+   {
+    "time": 57.469,
+    "type": "duck",
+    "pitch": 61.4
+   },
+   {
+    "time": 60.116,
+    "type": "branch",
+    "pitch": 58.4
+   },
+   {
+    "time": 62.229,
+    "type": "jump",
+    "pitch": 67.3
+   },
+   {
+    "time": 66.664,
+    "type": "cow",
+    "pitch": 63.9,
+    "hold": 2.31
+   },
+   {
+    "time": 70.356,
+    "type": "jump",
+    "pitch": 62.1
+   },
+   {
+    "time": 74.025,
+    "type": "deer",
+    "pitch": 62.1
+   },
+   {
+    "time": 77.717,
+    "type": "duck",
+    "pitch": 61.8
+   },
+   {
+    "time": 80.341,
+    "type": "branch",
+    "pitch": 61.9
+   },
+   {
+    "time": 82.663,
+    "type": "duck",
+    "pitch": 56.8
+   },
+   {
+    "time": 86.657,
+    "type": "jump",
+    "pitch": 65.7
+   },
+   {
+    "time": 92.605,
+    "type": "owl",
+    "pitch": 62.1,
+    "hold": 2.48
+   },
+   {
+    "time": 96.665,
+    "type": "deer",
+    "pitch": 66.0
+   },
+   {
+    "time": 102.98,
+    "type": "owl",
+    "pitch": 62.1,
+    "hold": 3.0
+   },
+   {
+    "time": 108.251,
+    "type": "branch",
+    "pitch": 59.9
+   },
+   {
+    "time": 110.666,
+    "type": "duck",
+    "pitch": 49.8
+   },
+   {
+    "time": 115.078,
+    "type": "branch",
+    "pitch": 61.9
+   },
+   {
+    "time": 118.77,
+    "type": "deer",
+    "pitch": 62.1
+   },
+   {
+    "time": 121.765,
+    "type": "duck",
+    "pitch": 61.9
+   },
+   {
+    "time": 125.388,
+    "type": "branch",
+    "pitch": 61.8
+   },
+   {
+    "time": 129.312,
+    "type": "duck",
+    "pitch": 49.7
+   },
+   {
+    "time": 132.981,
+    "type": "branch",
+    "pitch": 61.9
+   },
+   {
+    "time": 138.066,
+    "type": "jump",
+    "pitch": 69.3
+   },
+   {
+    "time": 142.454,
+    "type": "jump",
+    "pitch": 68.5
+   },
+   {
+    "time": 146.425,
+    "type": "jump",
+    "pitch": 68.9
+   },
+   {
+    "time": 148.77,
+    "type": "jump",
+    "pitch": 71.0
+   },
+   {
+    "time": 151.928,
+    "type": "cow",
+    "pitch": 63.9,
+    "hold": 1.38
+   },
+   {
+    "time": 154.831,
+    "type": "deer",
+    "pitch": 67.5
+   },
+   {
+    "time": 160.357,
+    "type": "duck",
+    "pitch": 60.9
+   },
+   {
+    "time": 164.026,
+    "type": "jump",
+    "pitch": 62.1
+   },
+   {
+    "time": 167.718,
+    "type": "jump",
+    "pitch": 62.1
+   },
+   {
+    "time": 171.41,
+    "type": "deer",
+    "pitch": 62.1
+   },
+   {
+    "time": 175.078,
+    "type": "jump",
+    "pitch": 62.1
+   },
+   {
+    "time": 178.77,
+    "type": "deer",
+    "pitch": 62.1
+   },
+   {
+    "time": 182.462,
+    "type": "jump",
+    "pitch": 65.8
+   },
+   {
+    "time": 186.34,
+    "type": "jump",
+    "pitch": 74.1
+   },
+   {
+    "time": 190.357,
+    "type": "branch",
+    "pitch": 57.0
+   },
+   {
+    "time": 194.364,
+    "type": "owl",
+    "pitch": 62.1,
+    "hold": 2.3
+   },
+   {
+    "time": 198.252,
+    "type": "duck",
+    "pitch": 61.8
+   },
+   {
+    "time": 201.944,
+    "type": "jump",
+    "pitch": 62.1
+   },
+   {
+    "time": 206.941,
+    "type": "owl",
+    "pitch": 62.1,
+    "hold": 2.23
+   },
+   {
+    "time": 210.884,
+    "type": "deer",
+    "pitch": 62.1
+   },
+   {
+    "time": 214.552,
+    "type": "jump",
+    "pitch": 62.1
+   },
+   {
+    "time": 219.586,
+    "type": "cow",
+    "pitch": 62.0,
+    "hold": 1.26
+   },
+   {
+    "time": 225.628,
+    "type": "branch",
+    "pitch": 61.8
+   },
+   {
+    "time": 230.058,
+    "type": "cow",
+    "pitch": 69.0,
+    "hold": 2.05
+   }
+  ],
+  "hard": [
+   {
+    "time": 10.89,
+    "type": "duck",
+    "pitch": 61.8
+   },
+   {
+    "time": 13.514,
+    "type": "branch",
+    "pitch": 58.1
+   },
+   {
+    "time": 16.161,
+    "type": "deer",
+    "pitch": 62.1
+   },
+   {
+    "time": 20.55,
+    "type": "jump",
+    "pitch": 63.9
+   },
+   {
+    "time": 24.752,
+    "type": "jump",
+    "pitch": 63.9
+   },
+   {
+    "time": 28.77,
+    "type": "jump",
+    "pitch": 63.8
+   },
+   {
+    "time": 30.65,
+    "type": "jump",
+    "pitch": 63.9
+   },
+   {
+    "time": 33.506,
+    "type": "duck",
+    "pitch": 56.6
+   },
+   {
+    "time": 36.13,
+    "type": "branch",
+    "pitch": 38.0
+   },
+   {
+    "time": 38.243,
+    "type": "deer",
+    "pitch": 61.9
+   },
+   {
+    "time": 42.812,
+    "type": "cow",
+    "pitch": 69.0,
+    "hold": 1.05
+   },
+   {
+    "time": 46.393,
+    "type": "deer",
+    "pitch": 62.0
+   },
+   {
+    "time": 50.364,
+    "type": "cow",
+    "pitch": 66.0,
+    "hold": 1.47
+   },
+   {
+    "time": 53.87,
+    "type": "jump",
+    "pitch": 70.5
+   },
+   {
+    "time": 55.403,
+    "type": "deer",
+    "pitch": 64.7
+   },
+   {
+    "time": 57.469,
+    "type": "duck",
+    "pitch": 61.4
+   },
+   {
+    "time": 60.116,
+    "type": "branch",
+    "pitch": 58.4
+   },
+   {
+    "time": 62.229,
+    "type": "jump",
+    "pitch": 67.3
+   },
+   {
+    "time": 66.664,
+    "type": "cow",
+    "pitch": 63.9,
+    "hold": 2.31
+   },
+   {
+    "time": 72.469,
+    "type": "duck",
+    "pitch": 58.6
+   },
+   {
+    "time": 75.093,
+    "type": "jump",
+    "pitch": 62.1
+   },
+   {
+    "time": 77.717,
+    "type": "branch",
+    "pitch": 61.8
+   },
+   {
+    "time": 80.341,
+    "type": "duck",
+    "pitch": 61.9
+   },
+   {
+    "time": 82.663,
+    "type": "branch",
+    "pitch": 56.8
+   },
+   {
+    "time": 85.612,
+    "type": "jump",
+    "pitch": 62.1
+   },
+   {
+    "time": 88.259,
+    "type": "duck",
+    "pitch": 37.8
+   },
+   {
+    "time": 92.605,
+    "type": "owl",
+    "pitch": 62.1,
+    "hold": 2.48
+   },
+   {
+    "time": 96.665,
+    "type": "deer",
+    "pitch": 66.0
+   },
+   {
+    "time": 102.98,
+    "type": "owl",
+    "pitch": 62.1,
+    "hold": 3.0
+   },
+   {
+    "time": 108.251,
+    "type": "branch",
+    "pitch": 59.9
+   },
+   {
+    "time": 110.086,
+    "type": "deer",
+    "pitch": 62.0
+   },
+   {
+    "time": 112.988,
+    "type": "jump",
+    "pitch": 62.1
+   },
+   {
+    "time": 115.078,
+    "type": "duck",
+    "pitch": 61.9
+   },
+   {
+    "time": 117.725,
+    "type": "branch",
+    "pitch": 59.7
+   },
+   {
+    "time": 121.765,
+    "type": "duck",
+    "pitch": 61.9
+   },
+   {
+    "time": 123.507,
+    "type": "branch",
+    "pitch": 50.0
+   },
+   {
+    "time": 125.388,
+    "type": "duck",
+    "pitch": 61.8
+   },
+   {
+    "time": 128.244,
+    "type": "jump",
+    "pitch": 62.1
+   },
+   {
+    "time": 130.868,
+    "type": "branch",
+    "pitch": 49.7
+   },
+   {
+    "time": 133.515,
+    "type": "duck",
+    "pitch": 61.9
+   },
+   {
+    "time": 136.139,
+    "type": "deer",
+    "pitch": 62.1
+   },
+   {
+    "time": 138.066,
+    "type": "jump",
+    "pitch": 69.3
+   },
+   {
+    "time": 139.622,
+    "type": "deer",
+    "pitch": 65.4
+   },
+   {
+    "time": 142.454,
+    "type": "jump",
+    "pitch": 68.5
+   },
+   {
+    "time": 144.335,
+    "type": "branch",
+    "pitch": 57.4
+   },
+   {
+    "time": 146.425,
+    "type": "jump",
+    "pitch": 68.9
+   },
+   {
+    "time": 148.77,
+    "type": "jump",
+    "pitch": 71.0
+   },
+   {
+    "time": 151.928,
+    "type": "cow",
+    "pitch": 63.9,
+    "hold": 1.38
+   },
+   {
+    "time": 154.831,
+    "type": "deer",
+    "pitch": 67.5
+   },
+   {
+    "time": 157.733,
+    "type": "deer",
+    "pitch": 62.1
+   },
+   {
+    "time": 160.357,
+    "type": "duck",
+    "pitch": 60.9
+   },
+   {
+    "time": 162.981,
+    "type": "jump",
+    "pitch": 68.7
+   },
+   {
+    "time": 165.605,
+    "type": "deer",
+    "pitch": 62.1
+   },
+   {
+    "time": 168.252,
+    "type": "jump",
+    "pitch": 66.6
+   },
+   {
+    "time": 170.876,
+    "type": "jump",
+    "pitch": 66.1
+   },
+   {
+    "time": 173.523,
+    "type": "jump",
+    "pitch": 62.1
+   },
+   {
+    "time": 176.147,
+    "type": "jump",
+    "pitch": 62.1
+   },
+   {
+    "time": 178.77,
+    "type": "deer",
+    "pitch": 62.1
+   },
+   {
+    "time": 181.394,
+    "type": "jump",
+    "pitch": 67.0
+   },
+   {
+    "time": 184.854,
+    "type": "jump",
+    "pitch": 64.0
+   },
+   {
+    "time": 186.34,
+    "type": "jump",
+    "pitch": 74.1
+   },
+   {
+    "time": 189.312,
+    "type": "jump",
+    "pitch": 62.1
+   },
+   {
+    "time": 194.364,
+    "type": "owl",
+    "pitch": 62.1,
+    "hold": 2.3
+   },
+   {
+    "time": 200.342,
+    "type": "branch",
+    "pitch": 60.9
+   },
+   {
+    "time": 202.989,
+    "type": "deer",
+    "pitch": 62.1
+   },
+   {
+    "time": 206.941,
+    "type": "owl",
+    "pitch": 62.1,
+    "hold": 2.23
+   },
+   {
+    "time": 212.973,
+    "type": "jump",
+    "pitch": 62.1
+   },
+   {
+    "time": 215.62,
+    "type": "jump",
+    "pitch": 69.0
+   },
+   {
+    "time": 219.586,
+    "type": "cow",
+    "pitch": 62.0,
+    "hold": 1.26
+   },
+   {
+    "time": 222.47,
+    "type": "deer",
+    "pitch": 62.1
+   },
+   {
+    "time": 225.628,
+    "type": "duck",
+    "pitch": 61.8
+   },
+   {
+    "time": 230.058,
+    "type": "cow",
+    "pitch": 69.0,
+    "hold": 2.05
+   }
+  ]
+ }
+}

@@ -1,0 +1,15 @@
+.backup
+.git
+.gitignore
+.vercel
+.vercel-home
+node_modules
+tools
+server.js
+package.json
+package-lock.json
+**/.DS_Store
+music/**/*.wav
+music/*/chart.json
+music/*/lyrics.json
+charts/*.analysis.json

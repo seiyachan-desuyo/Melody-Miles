@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#FDFCF8" />
+    <title>Melody Miles / 旋律千里</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Klee+One:wght@400;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body data-state="menu">
+    <main id="app">
+      <div id="stage" aria-hidden="true"></div>
+      <div class="sky-wash" aria-hidden="true">
+        <span class="cloud cloud-1"></span>
+        <span class="cloud cloud-2"></span>
+        <span class="cloud cloud-3"></span>
+        <span class="cloud cloud-4"></span>
+        <span class="cloud cloud-5"></span>
+      </div>
+      <div class="paper-fiber" aria-hidden="true"></div>
+      <div class="paper-grain" aria-hidden="true"></div>
+      <div class="edge-fade" aria-hidden="true"></div>
+
+      <header class="hud">
+        <div class="identity">
+          <a class="brand" href="./" aria-label="Melody Miles 旋律千里，首页">
+            <span>MELODY MILES</span><small>旋律千里</small>
+          </a>
+        </div>
+        <div class="score-block" aria-live="off">
+          <span class="hud-label" data-i18n="hud.distance">距离</span>
+          <div class="score" id="score-wrap" aria-label="当前距离"><span id="score">0000</span><small>M</small></div>
+          <span class="mode-readout"><i data-i18n="hud.mode">模式</i><b id="mode-name">无限模式</b></span>
+          <div class="item-status" id="item-status" aria-label="收集状态">
+            <span class="life-readout" id="life-status" aria-label="生命 5/5">
+              <i aria-hidden="true"></i><i aria-hidden="true"></i><i aria-hidden="true"></i><i aria-hidden="true"></i><i aria-hidden="true"></i>
+            </span>
+            <span class="coin-readout" aria-label="金币"><i aria-hidden="true"></i><b id="coin-count">0</b></span>
+            <span class="power-readout magnet-readout" id="magnet-status" hidden aria-label="磁铁生效中">
+              <i aria-hidden="true"></i><b id="magnet-time">0</b>
+            </span>
+            <span class="power-readout shield-readout" id="shield-status" hidden aria-label="护盾已就绪">
+              <i aria-hidden="true"></i>
+            </span>
+          </div>
+        </div>
+        <div class="hud-actions">
+          <div class="lang-switch" role="group" aria-label="语言">
+            <button type="button" data-lang="zh" aria-pressed="true">ZH</button>
+            <span aria-hidden="true">/</span>
+            <button type="button" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+          <button class="sound-toggle" id="sound-toggle" aria-label="开启麦克风" aria-pressed="false">
+            <span class="voice-rings" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 14.5A3.5 3.5 0 0 0 15.5 11V6a3.5 3.5 0 1 0-7 0v5a3.5 3.5 0 0 0 3.5 3.5ZM5.25 11a.75.75 0 0 1 1.5 0 5.25 5.25 0 0 0 10.5 0 .75.75 0 0 1 1.5 0 6.75 6.75 0 0 1-6 6.71V21h2.75a.75.75 0 0 1 0-1.5h-7a.75.75 0 0 1 0-1.5h2.75v-3.29A6.75 6.75 0 0 1 5.25 11Z"/></svg>
+            <span class="mic-label" data-i18n="hud.mic">麦克风</span>
+          </button>
+          <button class="vocal-toggle" id="vocal-toggle" aria-pressed="false" hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18.5a3 3 0 1 1-2-5.65V5.2l10-2.2v9.6a3 3 0 1 1-2-2.83V5.5L9 7.05v11.45Z"/></svg>
+            <span class="vocal-label" data-i18n="hud.vocalOff">原唱关</span>
+          </button>
+        </div>
+      </header>
+
+      <aside class="biome-readout" aria-live="polite" hidden>
+        <span class="hud-label" data-i18n="hud.zone">区域</span>
+        <strong id="biome-name">月光公路</strong>
+        <span id="biome-desc">穿过静谧林道</span>
+      </aside>
+
+      <section class="start-panel" id="start-panel">
+        <p class="state-index"><span>01</span><span id="start-difficulty">随机难度</span></p>
+        <h1 id="start-title">无限模式</h1>
+        <p class="state-copy" data-i18n="start.subtitle">用爆发声冲散挡路的动物。</p>
+        <div class="control-list" aria-label="操作说明">
+          <span><kbd>↑</kbd><b data-i18n="controls.jump">跳跃</b></span>
+          <span><kbd>↓</kbd><b data-i18n="controls.duck">俯身</b></span>
+          <span><kbd>SPACE</kbd><b data-i18n="controls.voice">发声</b></span>
+        </div>
+        <div class="skin-picker" id="skin-picker" role="group" aria-label="选择角色">
+          <div class="skin-heading">
+            <span data-i18n="skin.label">角色</span>
+            <strong id="skin-name">林间邮差</strong>
+          </div>
+          <div class="skin-options" id="skin-options"></div>
+          <button type="button" class="skin-customize" id="customize-open" data-i18n="skin.edit">造型</button>
+        </div>
+        <button id="start-button" class="run-action"><span>ENTER</span><b data-i18n="actions.start">开始奔跑</b></button>
+      </section>
+
+      <section class="avatar-studio" id="avatar-studio" hidden aria-labelledby="avatar-studio-title">
+        <header class="studio-header">
+          <p class="state-index"><span>00</span><span data-i18n="studio.eyebrow">角色造型</span></p>
+          <h2 id="avatar-studio-title" data-i18n="studio.title">造型台</h2>
+          <button type="button" class="studio-close" id="studio-close" aria-label="关闭">×</button>
+        </header>
+        <div class="studio-panel">
+          <nav class="studio-tabs" id="studio-tabs" role="tablist" aria-label="造型分类"></nav>
+          <div class="studio-progress" id="studio-progress" aria-label="造型解锁进度"></div>
+          <div class="studio-options" id="studio-options"></div>
+          <footer class="studio-actions">
+            <button type="button" class="studio-icon-action" id="studio-undo" aria-label="撤销" title="撤销">↶</button>
+            <button type="button" class="studio-secondary-action" id="studio-randomize" data-i18n="studio.randomize">随机生成</button>
+            <button type="button" class="studio-save" id="studio-save" data-i18n="studio.save">保存角色</button>
+          </footer>
+        </div>
+      </section>
+
+      <div class="game-tip" id="game-tip" aria-live="polite">准备</div>
+      <div id="hint-text" class="hint-text" aria-live="polite"></div>
+
+      <div class="pitch-guide" id="pitch-guide" hidden aria-label="歌曲音调提示">
+        <div class="pitch-guide-lane">
+          <div class="pitch-guide-notes" id="pitch-guide-notes"></div>
+          <i class="pitch-guide-playhead" aria-hidden="true"></i>
+          <i class="pitch-guide-voice" id="pitch-guide-voice" aria-hidden="true"></i>
+        </div>
+      </div>
+
+      <div class="song-progress" id="song-progress" hidden aria-label="歌曲进度">
+        <span id="song-elapsed">0:00</span>
+        <div class="song-progress-track" aria-hidden="true"><i id="song-progress-fill"></i></div>
+        <span id="song-duration">0:00</span>
+      </div>
+
+      <div class="lyric-board" id="lyric-board" hidden aria-live="polite">
+        <p class="lyric-prev" id="lyric-prev"></p>
+        <p class="lyric-now" id="lyric-now"><span class="lyric-fill" id="lyric-fill"></span></p>
+        <p class="lyric-next" id="lyric-next"></p>
+      </div>
+
+      <section class="start-panel calib-panel" id="calib-panel" hidden>
+        <p class="state-index"><span>02</span><span data-i18n="calib.index">声音校准</span></p>
+        <h2 id="calib-title">测试你的声音</h2>
+        <p id="calib-desc" class="state-copy">升高音调跳跃，降低音调俯身。</p>
+        <div class="calib-progress" aria-label="校准进度">
+          <div id="calib-bar-high" class="progress-segment"><span data-i18n="calib.high">高音</span></div>
+          <div id="calib-bar-low" class="progress-segment"><span data-i18n="calib.low">低音</span></div>
+        </div>
+        <button id="skip-calib" class="run-action"><span>S</span><b data-i18n="actions.skip">跳过并开始</b></button>
+      </section>
+
+      <section class="result-panel" id="result-panel" hidden>
+        <p class="state-index"><span>03</span><span data-i18n="result.index">本次结束</span></p>
+        <span class="result-label" data-i18n="result.distance">本次距离</span>
+        <strong id="result-score">0000M</strong>
+        <div class="result-actions">
+          <button id="replay-button" class="run-action replay-action" hidden aria-pressed="false">
+            <span aria-hidden="true">▶</span><b data-i18n="actions.replay">回听演唱</b>
+          </button>
+          <button id="restart-button" class="run-action"><span>R</span><b data-i18n="actions.restart">再次奔跑</b></button>
+        </div>
+      </section>
+
+      <section class="track-selector" id="track-selector" aria-label="歌曲选择">
+        <span class="hud-label" data-i18n="selector.label">选择模式</span>
+        <div class="track-carousel">
+          <div class="track-rail" id="track-rail"></div>
+        </div>
+        <div class="track-meta">
+          <div class="track-title-row">
+            <button type="button" class="track-arrow" id="track-prev" aria-label="上一首">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 5.3a1 1 0 0 1 0 1.4L9.4 12l5.3 5.3a1 1 0 0 1-1.4 1.4l-6-6a1 1 0 0 1 0-1.4l6-6a1 1 0 0 1 1.4 0Z"/></svg>
+            </button>
+            <b id="track-title">无限模式</b>
+            <button type="button" class="track-arrow" id="track-next" aria-label="下一首">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.3 5.3a1 1 0 0 1 1.4 0l6 6a1 1 0 0 1 0 1.4l-6 6a1 1 0 0 1-1.4-1.4l5.3-5.3-5.3-5.3a1 1 0 0 1 0-1.4Z"/></svg>
+            </button>
+          </div>
+          <span id="track-sub">障碍随机生成</span>
+        </div>
+        <div class="difficulty-picker" id="difficulty-picker" role="group" aria-label="关卡难度" hidden>
+          <button type="button" data-difficulty="easy">简单</button>
+          <button type="button" data-difficulty="normal">普通</button>
+          <button type="button" data-difficulty="hard">困难</button>
+        </div>
+      </section>
+
+      <footer class="system-line">
+        <span><i></i><span data-i18n="footer.ready">系统就绪</span></span>
+        <span data-i18n="footer.keyboard">键盘 / 声音双控制</span>
+      </footer>
+    </main>
+    <script type="importmap">
+      { "imports": { "three": "https://unpkg.com/three@0.167.1/build/three.module.js" } }
+    </script>
+    <script type="module" src="./app.js?v=progression-v2"></script>
+  </body>
+</html>

@@ -1,0 +1,9 @@
+node_modules/
+tools/.cache/
+.DS_Store
+.vercel/
+.vercel-home/
+.vercel-home-cli/
+.backup/
+.vercel
+.env*

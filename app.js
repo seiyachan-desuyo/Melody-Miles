@@ -406,6 +406,8 @@ const tracks = [
     name:{ zh:"夏天的风", en:"Summer Wind" }, descKey:"mode.songDesc" },
   { id:"棠梨煎雪", mode:"song", biome:1, cover:"music/棠梨煎雪/封面.jpg", chart:"charts/棠梨煎雪.json",
     name:{ zh:"棠梨煎雪", en:"Snow Pear Brew" }, descKey:"mode.songDesc" },
+  { id:"走建國路回家但後座少为泥", mode:"song", biome:2, cover:"music/走建國路回家但後座少为泥/封面.png", chart:"charts/走建國路回家但後座少为泥.json",
+    name:{ zh:"走建國路回家但後座少为泥", en:"Riding Home on Jianguo Road" }, descKey:"mode.songDesc" },
 ];
 function trackName(track) {
   if (track.nameKey) return t(track.nameKey);
