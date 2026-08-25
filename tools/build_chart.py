@@ -50,6 +50,7 @@ TITLE_EN = {
     "夏天的风": "Summer Wind",
     "棠梨煎雪": "Snow Pear Brew",
     "走建國路回家但後座少为泥": "Riding Home on Jianguo Road",
+    "老人与海": "The Old Man and the Sea",
 }
 
 # 每个难度：最小事件间隔、最多保留的候选比例、允许的最大空档
